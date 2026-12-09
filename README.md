@@ -284,6 +284,10 @@ embedded-agent-skills/
 └── .github/workflows/check.yml
 ```
 
+## 相关文章
+
+- [从全部失效到 16 个全绿：AI Agent 嵌入式 Skill 修复实录](docs/csdn-article.md)
+
 ## 说明
 
 - 这些 skill 通过命令行调用厂商工具，Keil、IAR、J-Link、ESP-IDF、PlatformIO 等

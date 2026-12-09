@@ -1,6 +1,7 @@
-# 给 AI Agent 补上嵌入式工具链：一次修复 16 个 build/flash/debug/static Skill
+# 从全部失效到 16 个全绿：AI Agent 嵌入式 Skill 修复实录（Keil/OpenOCD/cppcheck）
 
-> 仓库：<https://github.com/Asxiangeshennan/embedded-agent-skills>
+> **GitHub 仓库（全部代码 + 一键安装）**：<https://github.com/Asxiangeshennan/embedded-agent-skills>
+>
 > 环境：Windows 11 + Python 3.12 + Keil MDK 5.43 + cppcheck 2.22
 
 ## 一、背景：让 AI 帮你编译、烧录、调试
@@ -295,3 +296,13 @@ MIT 协议。仓库不包含任何厂商工具链，Keil、IAR、J-Link、ESP-ID
 如果你也在用 AI Agent 做嵌入式开发，欢迎直接拿走；遇到不适配的厂商版本，改 `shared/tool_config.py` 里的候选路径就行。
 
 > 最后提醒一句：**能编译不等于能烧录**。第一次上手某个 skill，先跑 `--detect`，确认探针、目标板和电压都对，再执行写操作。
+
+---
+
+**GitHub 仓库**：<https://github.com/Asxiangeshennan/embedded-agent-skills>
+
+**一键安装**：
+
+```bash
+npx github:Asxiangeshennan/embedded-agent-skills
+```
