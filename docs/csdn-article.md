@@ -1,4 +1,4 @@
-# 当 AI 助手遇上 Keil：16 个嵌入式 Skill 修复记
+# 一次 shared 目录缺失，让 16 个嵌入式 Skill 全部失效
 
 > **GitHub 仓库（全部代码 + 一键安装）**：<https://github.com/Asxiangeshennan/embedded-agent-skills>
 >

@@ -286,7 +286,7 @@ embedded-agent-skills/
 
 ## 相关文章
 
-- [当 AI 助手遇上 Keil：16 个嵌入式 Skill 修复记](docs/csdn-article.md)
+- [一次 shared 目录缺失，让 16 个嵌入式 Skill 全部失效](docs/csdn-article.md)
 
 ## 说明
 
