@@ -217,10 +217,26 @@ python scripts/check_skills.py
 
 ## 七、怎么用
 
+最省事的是直接用 npm / npx（不需要发布到 registry，从 GitHub 装）：
+
+```bash
+npx github:Asxiangeshennan/embedded-agent-skills
+```
+
+或者全局安装：
+
+```bash
+npm install -g github:Asxiangeshennan/embedded-agent-skills
+embedded-agent-skills
+```
+
+也可以手动 clone：
+
 ```bash
 git clone https://github.com/Asxiangeshennan/embedded-agent-skills.git
 cd embedded-agent-skills
 ```
+
 
 Windows：
 

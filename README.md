@@ -58,6 +58,31 @@
 
 ## 安装
 
+### npm / npx（推荐）
+
+不需要发布到 npm registry，直接从 GitHub 安装：
+
+```bash
+# 直接运行安装器（不落地全局包）
+npx github:Asxiangeshennan/embedded-agent-skills
+
+# 或全局安装，之后用 embedded-agent-skills 命令
+npm install -g github:Asxiangeshennan/embedded-agent-skills
+embedded-agent-skills
+```
+
+常用参数：
+
+```bash
+embedded-agent-skills --target /path/to/skills   # 自定义目录
+embedded-agent-skills --force                    # 覆盖已存在的目录
+embedded-agent-skills --dry-run                  # 只预览
+embedded-agent-skills --list                     # 列出会安装的条目
+```
+
+> 包名 `embedded-agent-skills` 在 npm registry 上目前未被占用。如果以后想
+> `npm i -g embedded-agent-skills`，在仓库根目录执行 `npm publish` 即可（需要你自己的 npm 账号）。
+
 ### Windows
 
 ```powershell
@@ -250,6 +275,8 @@ embedded-agent-skills/
 ├── memory-analysis/
 ├── rtos-debug/
 ├── static-analysis/
+├── bin/install.js
+├── package.json
 ├── scripts/check_skills.py
 ├── install.ps1
 ├── install.sh

@@ -1,0 +1,58 @@
+{
+  "name": "embedded-agent-skills",
+  "version": "1.0.0",
+  "description": "Agent skills for embedded C/C++: Keil, IAR, CMake, Makefile, PlatformIO, ESP-IDF build/flash/debug, cppcheck/MISRA, memory analysis.",
+  "license": "MIT",
+  "author": "Asxiangeshennan",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Asxiangeshennan/embedded-agent-skills.git"
+  },
+  "homepage": "https://github.com/Asxiangeshennan/embedded-agent-skills",
+  "bugs": {
+    "url": "https://github.com/Asxiangeshennan/embedded-agent-skills/issues"
+  },
+  "bin": {
+    "embedded-agent-skills": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "shared/",
+    "build-cmake/",
+    "build-iar/",
+    "build-idf/",
+    "build-keil/",
+    "build-makefile/",
+    "build-platformio/",
+    "flash-idf/",
+    "flash-jlink/",
+    "flash-keil/",
+    "flash-openocd/",
+    "flash-platformio/",
+    "debug-gdb-openocd/",
+    "debug-jlink/",
+    "memory-analysis/",
+    "rtos-debug/",
+    "static-analysis/",
+    "scripts/",
+    "docs/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16.7"
+  },
+  "keywords": [
+    "ai-agent",
+    "skills",
+    "embedded",
+    "stm32",
+    "keil",
+    "iar",
+    "openocd",
+    "jlink",
+    "cppcheck",
+    "esp-idf",
+    "platformio"
+  ]
+}
