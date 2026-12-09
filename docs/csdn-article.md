@@ -2,6 +2,8 @@
 
 > **GitHub 仓库（全部代码 + 一键安装）**：<https://github.com/Asxiangeshennan/embedded-agent-skills>
 >
+> **CSDN 同步发布**：<https://blog.csdn.net/2503_93333717/article/details/172135626>
+>
 > 环境：Windows 11 + Python 3.12 + Keil MDK 5.43 + cppcheck 2.22
 
 ## 一、背景：让 AI 帮你编译、烧录、调试
@@ -300,6 +302,8 @@ MIT 协议。仓库不包含任何厂商工具链，Keil、IAR、J-Link、ESP-ID
 ---
 
 **GitHub 仓库**：<https://github.com/Asxiangeshennan/embedded-agent-skills>
+
+**CSDN 文章**：<https://blog.csdn.net/2503_93333717/article/details/172135626>
 
 **一键安装**：
 

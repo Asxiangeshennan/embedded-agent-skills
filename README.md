@@ -1,6 +1,7 @@
 # Embedded Agent Skills
 
 [![check](https://github.com/Asxiangeshennan/embedded-agent-skills/actions/workflows/check.yml/badge.svg)](https://github.com/Asxiangeshennan/embedded-agent-skills/actions/workflows/check.yml)
+[![CSDN](https://img.shields.io/badge/CSDN-%E9%98%85%E8%AF%BB%E5%8E%9F%E6%96%87-red.svg)](https://blog.csdn.net/2503_93333717/article/details/172135626)
 
 给 AI 编程 Agent（OpenCode / Claude Code 等）用的**嵌入式 C/C++ 工具链 skill 合集**：
 
@@ -286,7 +287,8 @@ embedded-agent-skills/
 
 ## 相关文章
 
-- [一次 shared 目录缺失，让 16 个嵌入式 Skill 全部失效](docs/csdn-article.md)
+- GitHub 版：[一次 shared 目录缺失，让 16 个嵌入式 Skill 全部失效](docs/csdn-article.md)
+- CSDN 版：[同标题](https://blog.csdn.net/2503_93333717/article/details/172135626)
 
 ## 说明
 
