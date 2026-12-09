@@ -1,0 +1,21 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Python syntax check
+        run: python -m compileall -q shared build-cmake build-iar build-idf build-keil build-makefile build-platformio flash-idf flash-jlink flash-keil flash-openocd flash-platformio debug-gdb-openocd debug-jlink memory-analysis rtos-debug static-analysis
+
+      - name: Skill CLI smoke test
+        run: python scripts/check_skills.py
