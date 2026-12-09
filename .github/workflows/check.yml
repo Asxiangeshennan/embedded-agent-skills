@@ -19,3 +19,9 @@ jobs:
 
       - name: Skill CLI smoke test
         run: python scripts/check_skills.py
+
+      - name: npm installer smoke test
+        shell: pwsh
+        run: |
+          node bin/install.js --target "$env:RUNNER_TEMP\skills"
+          python "$env:RUNNER_TEMP\skills\static-analysis\scripts\static_analyzer.py" --help | Out-Null
