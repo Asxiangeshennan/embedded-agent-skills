@@ -286,7 +286,7 @@ embedded-agent-skills/
 
 ## 相关文章
 
-- [16 个嵌入式 AI 技能插件的修复记录](docs/csdn-article.md)
+- [当 AI 助手遇上 Keil：16 个嵌入式 Skill 修复记](docs/csdn-article.md)
 
 ## 说明
 

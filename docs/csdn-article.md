@@ -1,4 +1,4 @@
-# 16 个嵌入式 AI 技能插件的修复记录
+# 当 AI 助手遇上 Keil：16 个嵌入式 Skill 修复记
 
 > **GitHub 仓库（全部代码 + 一键安装）**：<https://github.com/Asxiangeshennan/embedded-agent-skills>
 >
