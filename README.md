@@ -286,7 +286,7 @@ embedded-agent-skills/
 
 ## 相关文章
 
-- [从全部失效到 16 个全绿：AI Agent 嵌入式 Skill 修复实录](docs/csdn-article.md)
+- [16 个嵌入式 AI 技能插件的修复记录](docs/csdn-article.md)
 
 ## 说明
 
