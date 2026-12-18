@@ -61,7 +61,7 @@
 
 ### npm / npx（推荐）
 
-已发布到 npmjs（v1.0.0）：https://www.npmjs.com/package/embedded-agent-skills
+已发布到 npmjs（v1.0.1）：https://www.npmjs.com/package/embedded-agent-skills
 
 ```bash
 # 直接运行安装器（不落地全局包）

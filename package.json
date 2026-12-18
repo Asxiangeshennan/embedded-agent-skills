@@ -1,6 +1,6 @@
 {
   "name": "embedded-agent-skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Agent skills for embedded C/C++: Keil, IAR, CMake, Makefile, PlatformIO, ESP-IDF build/flash/debug, cppcheck/MISRA, memory analysis.",
   "license": "MIT",
   "author": "Asxiangeshennan",
